@@ -12,3 +12,6 @@ target/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Custom files
+EXECUTION_RESULTS/
